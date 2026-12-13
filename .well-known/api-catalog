@@ -1,0 +1,46 @@
+{
+ "linkset": [
+  {
+   "anchor": "https://thai.inaflash.cards/",
+   "service-desc": [
+    {
+     "href": "https://inaflash.cards/openapi.json",
+     "type": "application/vnd.oai.openapi+json"
+    }
+   ],
+   "service-doc": [
+    {
+     "href": "https://inaflash.cards/developers/",
+     "type": "text/html"
+    }
+   ],
+   "describedby": [
+    {
+     "href": "https://thai.inaflash.cards/sitemap.xml",
+     "type": "application/xml"
+    }
+   ]
+  },
+  {
+   "anchor": "https://jp.inaflash.cards/",
+   "service-desc": [
+    {
+     "href": "https://inaflash.cards/openapi.json",
+     "type": "application/vnd.oai.openapi+json"
+    }
+   ],
+   "service-doc": [
+    {
+     "href": "https://inaflash.cards/developers/",
+     "type": "text/html"
+    }
+   ],
+   "describedby": [
+    {
+     "href": "https://jp.inaflash.cards/sitemap.xml",
+     "type": "application/xml"
+    }
+   ]
+  }
+ ]
+}
